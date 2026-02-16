@@ -1,13 +1,9 @@
+
+# # Define the year and month
 import calendar
-
-# Define the year and month
-year = 2025  # Example year
-month = 2    # Example month (February)
-
-# Create a TextCalendar object and specify Sunday (6) as the first day of the week
-cal = calendar.TextCalendar(firstweekday=calendar.SUNDAY)
-
-# Generate and print the formatted calendar for the specified month and year
-print(f"Calendar for {calendar.month_name[month]} {year}:")
-formatted_calendar = cal.formatmonth(year, month)
-print(formatted_calendar)
+# Create a TextCalendar object starting from Sunday as the first day of the week
+cal = calendar.TextCalendar(calendar.SUNDAY)
+# Print the header for the calendar for the first month of 2022
+print('First Month - 2022')
+# Print the calendar for January 2022
+print(cal.prmonth(2022, 2))
